@@ -2,7 +2,7 @@
 
 First steps with images: loading, grayscale, quantising, splitting channels, rotating, flipping, cropping and drawing.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
